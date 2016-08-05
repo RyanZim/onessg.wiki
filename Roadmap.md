@@ -1,6 +1,5 @@
 # Roadmap
 
-- Rewrite docs
 - Parse Markdown (use marked)
 - Add `_draft` option
 - Add optional config file for passing cli options as json
