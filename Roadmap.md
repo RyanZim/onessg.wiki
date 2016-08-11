@@ -1,6 +1,6 @@
 # Roadmap
 
-- Parse Markdown (use marked)
+- Parse Markdown (use marked) - **WIP**
 - Add `_draft` option
 - Add optional config file for passing cli options as json
 - Use gray-matter for parsing front-matter
