@@ -1,6 +1,5 @@
 # Roadmap
 
-- Pass `_path` to templates - Unsure if this is worth it
 - Support more file types for _defaults file
 
 ## v2.0.0
